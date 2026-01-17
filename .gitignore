@@ -1,0 +1,6 @@
+.CHANGES
+.cascade-wiggum.json
+.ralph-cascade.log
+.venv/
+__pycache__/
+*.pyc
